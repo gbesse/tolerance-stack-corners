@@ -80,3 +80,12 @@ FR : [gauge-rr-crossed](https://github.com/gbesse/gauge-rr-crossed) est un autre
 EN: [gauge-rr-crossed](https://github.com/gbesse/gauge-rr-crossed) is a different portfolio diagnostic. Here: Compare worst-case tolerances and statistical assumptions. Scope comparison only, no affiliation or superiority benchmark.
 
 ES: [gauge-rr-crossed](https://github.com/gbesse/gauge-rr-crossed) es otro diagnóstico del portafolio. Aquí: Comparar tolerancias extremas e hipótesis estadísticas. Comparación de alcance, sin afiliación ni benchmark de superioridad.
+
+
+## Mise à jour / Update / Actualización
+
+Les bornes d’acceptation facultatives comparent les extrêmes calculés avec les limites et rendent les marges signées.
+
+Report signed tolerance margins against optional acceptance limits. Exact boundaries are included.
+
+Mostrar márgenes de tolerancia con signo frente a límites de aceptación opcionales. Se incluyen los valores de frontera.
